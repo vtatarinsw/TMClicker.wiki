@@ -1,6 +1,8 @@
 # Tactical Monsters Rumble Arena - Clicker
 
 ## Configuration
+![](https://github.com/vtatarinsw/TMClicker/blob/master/Docs/Images/01%20-%20Configuration.png)
+
 When run the game, please use following settings:
 * Screen resolution – 1280 x 800
 * Mode – Windowed (checked)
@@ -11,6 +13,13 @@ Current version of the clicker is limited to support one resolution only. It’s
 
 ## Play
 When the game has loaded, click on Rumble button.
+
+![](https://github.com/vtatarinsw/TMClicker/blob/master/Docs/Images/02%20-%20Play%20Main%20Screen.png)
+
 Next there are two options – the rumble will run or you see main screen. In first case please play one game manually to reach Rumble main page, see below.
 
+![](https://github.com/vtatarinsw/TMClicker/blob/master/Docs/Images/03%20-%20Play%20Rumble%20Screen.png)
+
 From this time you can run the Clicker by it “Run” button.
+
+![](https://github.com/vtatarinsw/TMClicker/blob/master/Docs/Images/04%20-%20Play%20Clicker%20View.png)
