@@ -1,6 +1,18 @@
 # Tactical Monsters Rumble Arena - Clicker
 
+## Tactical Monsters Official
+[Official WebSite](http://www.tacticalmonsters.com/)
+
+[Steam Page](http://store.steampowered.com/app/705220/Tactical_Monsters_Rumble_Arena/)
+
+Tactical Monsters Rumble Arena - Copyright Camex Games 2017. 
+
+**Author**: this tool is just game's fun custom development to help get more points in clan chest challenge.
+In case of any copyright issues, feel free to contact the author to resolve them.
+
 ## Configuration
+The TMClicker tool will start when you run the game only. As result, please run the game first.
+
 ![](https://github.com/vtatarinsw/TMClicker/blob/master/Docs/Images/01%20-%20Configuration.png)
 
 When run the game, please use following settings:
