@@ -3,6 +3,8 @@
 ## Tactical Monsters Official
 [Official WebSite](http://www.tacticalmonsters.com/)
 
+<a href="http://www.tacticalmonsters.com/" target="_blank">Official WebSite</a>
+
 [Steam Page](http://store.steampowered.com/app/705220/Tactical_Monsters_Rumble_Arena/)
 
 Tactical Monsters Rumble Arena - Copyright Camex Games 2017. 
