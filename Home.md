@@ -11,10 +11,10 @@ Tactical Monsters Rumble Arena - Copyright Camex Games 2017.
 In case of any copyright issues, feel free to contact the author to resolve them.
 
 ## October 28, 2018 – Updates
-•	Added new resolution support: 1280x720
-•	Fixed the last images update in the game
-•	Feb 1, 2019 – the version works fine
-
+* Added new resolution support: 1280x720
+* Fixed the last images update in the game
+* Feb 1, 2019 – the version works fine
+![](https://github.com/vtatarinsw/TMClicker/blob/master/Docs/Images/05%20-%20Play%20Clicker%20View%202.png)
 
 ## Configuration
 The TMClicker tool will start when you run the game only. As result, please run the game first.
