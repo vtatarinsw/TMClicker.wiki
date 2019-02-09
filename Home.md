@@ -10,6 +10,12 @@ Tactical Monsters Rumble Arena - Copyright Camex Games 2017.
 **Author**: this tool is just game's fun custom development to help get more points in clan chest challenge.
 In case of any copyright issues, feel free to contact the author to resolve them.
 
+## October 28, 2018 – Updates
+•	Added new resolution support: 1280x720
+•	Fixed the last images update in the game
+•	Feb 1, 2019 – the version works fine
+
+
 ## Configuration
 The TMClicker tool will start when you run the game only. As result, please run the game first.
 
